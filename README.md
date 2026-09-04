@@ -4,7 +4,9 @@
 
 ## 👋 Sobre mí
 
-¡Hola! Soy Adrián, coordinador IT y administrador de sistemas en el Ayuntamiento de Gascones. Gestiono la infraestructura tecnológica completa como único recurso IT en el municipio — endpoints, seguridad, copias de seguridad, coordinación con proveedores y cumplimiento normativo. Con base en desarrollo web y programación de sistemas, anteriormente trabajé más de 12 años como especialista en QA de motores de búsqueda en Lionbridge/Telus, y como desarrollador web freelance. Me apasiona crear soluciones eficientes y bien estructuradas, y aprender continuamente nuevas tecnologías.
+¡Hola! Soy Adrián, coordinador IT y administrador de sistemas en Madrid, España. Actualmente gestiono la infraestructura informática del Ayuntamiento de Gascones — gestión de equipos, seguridad, copias de seguridad, cumplimiento normativo y todo lo demás.
+
+Tengo experiencia previa en desarrollo web y programación de sistemas, y más de 14 años de trabajo en remoto, incluidos más de 12 en control de calidad de motores de búsqueda. Disfruto construyendo sistemas fiables, documentando lo que importa y haciendo que la tecnología funcione para personas que no son técnicas.
 
 ## 💻 Habilidades técnicas
 
@@ -33,7 +35,7 @@
 
 Único recurso IT presencial en el Ayuntamiento de Gascones, gestionando toda la infraestructura tecnológica en todos los departamentos municipales.
 
-- Gestión de endpoints: ~16 equipos — estaciones de trabajo Windows 11 Pro y un despliegue de Linux Mint para uso de acceso público (biblioteca), evitando costes de licencia adicionales
+- Gestión de endpoints: ~17 equipos — estaciones de trabajo Windows y un despliegue de Linux Mint para uso de acceso público (biblioteca), evitando costes de licencia adicionales
 - Equipos de acceso público endurecidos con DeepFreeze/overlayfs (3 Windows + 1 Linux Mint)
 - Seguridad: Kaspersky KSOS, filtrado DNS Zscaler, política antivirus y respuesta a incidentes
 - Sistemas de copia de seguridad: Duplicati + Filen.io, HTTrack, GitHub, redundancia local
@@ -71,10 +73,10 @@
 #### Proyectos seleccionados:
 - **[natural-acupuncture.com](https://natural-acupuncture.com/)** - Optimización de rendimiento, SEO, migración de sitio
 - **[acupunturanatural.com](https://web.archive.org/web/20190112201615/https://acupunturanatural.com/)** - Optimización y mantenimiento del sitio
-- **[acupuntura-natural-colombia.com](https://acupuntura-natural-colombia.com/)** - Configuración completa y mantenimiento del sitio
+- **acupuntura-natural-colombia.com** - Configuración completa y mantenimiento del sitio
 - **[sanadayana.com](https://web.archive.org/web/20171020115041/https://sanadayana.com/)** - Diseño de logo y asesoramiento empresarial
-- **[luisbomati.es](http://luisbomati.es/)** - Diseño de logo, diseño y desarrollo del sitio
-- **[adrianskar.com](https://dev.adrianskar.com)** - Portfolio personal (actualmente en desarrollo)
+- **[luisbomati.es](https://luisbomati.es/)** - Diseño de logo, diseño y desarrollo del sitio
+- **[adrianskar.com](https://dev.adrianskar.com)** - Portfolio personal
 
 ## 🚀 Proyectos destacados
 

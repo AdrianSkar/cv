@@ -73,10 +73,10 @@ Sole on-site IT resource for a small municipality near Madrid, managing the full
 #### Selected projects:
 - **[natural-acupuncture.com](https://natural-acupuncture.com/)** - Performance optimization, SEO, site migration
 - **[acupunturanatural.com](https://web.archive.org/web/20190112201615/https://acupunturanatural.com/)** - Site optimization and maintenance
-- **[acupuntura-natural-colombia.com](https://acupuntura-natural-colombia.com/)** - Full site setup and maintenance
+- **acupuntura-natural-colombia.com** - Full site setup and maintenance
 - **[sanadayana.com](https://web.archive.org/web/20171020115041/https://sanadayana.com/)** - Logo design and business advice
-- **[luisbomati.es](http://luisbomati.es/)** - Logo design, site design and development
-- **[adrianskar.com](https://dev.adrianskar.com)** - Personal portfolio (currently under development)
+- **[luisbomati.es](https://luisbomati.es/)** - Logo design, site design and development
+- **[adrianskar.com](https://dev.adrianskar.com)** - Personal portfolio
 
 ## 🚀 Featured projects
 

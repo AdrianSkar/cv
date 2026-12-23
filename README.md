@@ -6,7 +6,7 @@
 
 Hi! I'm Adrian, an IT coordinator & sysadmin based in Madrid, Spain. Currently managing IT infrastructure for a municipality near Madrid — endpoint management, security, backups, compliance, and everything in between.
 
-Background in web development and systems programming, with 14+ years of remote work, including 12+ in search engine quality assurance. I enjoy building reliable systems, documenting what matters, and making technology work for people who aren't technical.
+Background in web development and systems programming, with 12+ years of remote work in search engine quality assurance. I enjoy building reliable systems, documenting what matters, and making technology work for people who aren't technical.
 
 ## 💻 Technical skills
 

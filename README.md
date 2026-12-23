@@ -6,7 +6,7 @@
 
 ¡Hola! Soy Adrián, coordinador IT y administrador de sistemas en Madrid, España. Actualmente gestiono la infraestructura informática del Ayuntamiento de Gascones — gestión de equipos, seguridad, copias de seguridad, cumplimiento normativo y todo lo demás.
 
-Tengo experiencia previa en desarrollo web y programación de sistemas, y más de 14 años de trabajo en remoto, incluidos más de 12 en control de calidad de motores de búsqueda. Disfruto construyendo sistemas fiables, documentando lo que importa y haciendo que la tecnología funcione para personas que no son técnicas.
+Tengo experiencia previa en desarrollo web y programación de sistemas, y más de 12 años de trabajo en remoto en control de calidad de motores de búsqueda. Disfruto construyendo sistemas fiables, documentando lo que importa y haciendo que la tecnología funcione para personas que no son técnicas.
 
 ## 💻 Habilidades técnicas
 
